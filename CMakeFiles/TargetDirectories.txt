@@ -1,0 +1,3 @@
+/home/hack_dude/Downloads/mini-amazon/build/CMakeFiles/MiniAmazon.dir
+/home/hack_dude/Downloads/mini-amazon/build/CMakeFiles/edit_cache.dir
+/home/hack_dude/Downloads/mini-amazon/build/CMakeFiles/rebuild_cache.dir

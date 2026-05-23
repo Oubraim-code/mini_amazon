@@ -1,0 +1,74 @@
+[
+{
+  "directory": "/home/hack_dude/Downloads/mini-amazon/build",
+  "command": "/usr/bin/c++  -I/home/hack_dude/Downloads/mini-amazon/include -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/MiniAmazon.dir/src/Cart.cpp.o -c /home/hack_dude/Downloads/mini-amazon/src/Cart.cpp",
+  "file": "/home/hack_dude/Downloads/mini-amazon/src/Cart.cpp",
+  "output": "CMakeFiles/MiniAmazon.dir/src/Cart.cpp.o"
+},
+{
+  "directory": "/home/hack_dude/Downloads/mini-amazon/build",
+  "command": "/usr/bin/c++  -I/home/hack_dude/Downloads/mini-amazon/include -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/MiniAmazon.dir/src/Clothing.cpp.o -c /home/hack_dude/Downloads/mini-amazon/src/Clothing.cpp",
+  "file": "/home/hack_dude/Downloads/mini-amazon/src/Clothing.cpp",
+  "output": "CMakeFiles/MiniAmazon.dir/src/Clothing.cpp.o"
+},
+{
+  "directory": "/home/hack_dude/Downloads/mini-amazon/build",
+  "command": "/usr/bin/c++  -I/home/hack_dude/Downloads/mini-amazon/include -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/MiniAmazon.dir/src/Customer.cpp.o -c /home/hack_dude/Downloads/mini-amazon/src/Customer.cpp",
+  "file": "/home/hack_dude/Downloads/mini-amazon/src/Customer.cpp",
+  "output": "CMakeFiles/MiniAmazon.dir/src/Customer.cpp.o"
+},
+{
+  "directory": "/home/hack_dude/Downloads/mini-amazon/build",
+  "command": "/usr/bin/c++  -I/home/hack_dude/Downloads/mini-amazon/include -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/MiniAmazon.dir/src/ECommercePlatform.cpp.o -c /home/hack_dude/Downloads/mini-amazon/src/ECommercePlatform.cpp",
+  "file": "/home/hack_dude/Downloads/mini-amazon/src/ECommercePlatform.cpp",
+  "output": "CMakeFiles/MiniAmazon.dir/src/ECommercePlatform.cpp.o"
+},
+{
+  "directory": "/home/hack_dude/Downloads/mini-amazon/build",
+  "command": "/usr/bin/c++  -I/home/hack_dude/Downloads/mini-amazon/include -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/MiniAmazon.dir/src/Electronics.cpp.o -c /home/hack_dude/Downloads/mini-amazon/src/Electronics.cpp",
+  "file": "/home/hack_dude/Downloads/mini-amazon/src/Electronics.cpp",
+  "output": "CMakeFiles/MiniAmazon.dir/src/Electronics.cpp.o"
+},
+{
+  "directory": "/home/hack_dude/Downloads/mini-amazon/build",
+  "command": "/usr/bin/c++  -I/home/hack_dude/Downloads/mini-amazon/include -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/MiniAmazon.dir/src/Food.cpp.o -c /home/hack_dude/Downloads/mini-amazon/src/Food.cpp",
+  "file": "/home/hack_dude/Downloads/mini-amazon/src/Food.cpp",
+  "output": "CMakeFiles/MiniAmazon.dir/src/Food.cpp.o"
+},
+{
+  "directory": "/home/hack_dude/Downloads/mini-amazon/build",
+  "command": "/usr/bin/c++  -I/home/hack_dude/Downloads/mini-amazon/include -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/MiniAmazon.dir/src/Order.cpp.o -c /home/hack_dude/Downloads/mini-amazon/src/Order.cpp",
+  "file": "/home/hack_dude/Downloads/mini-amazon/src/Order.cpp",
+  "output": "CMakeFiles/MiniAmazon.dir/src/Order.cpp.o"
+},
+{
+  "directory": "/home/hack_dude/Downloads/mini-amazon/build",
+  "command": "/usr/bin/c++  -I/home/hack_dude/Downloads/mini-amazon/include -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/MiniAmazon.dir/src/Product.cpp.o -c /home/hack_dude/Downloads/mini-amazon/src/Product.cpp",
+  "file": "/home/hack_dude/Downloads/mini-amazon/src/Product.cpp",
+  "output": "CMakeFiles/MiniAmazon.dir/src/Product.cpp.o"
+},
+{
+  "directory": "/home/hack_dude/Downloads/mini-amazon/build",
+  "command": "/usr/bin/c++  -I/home/hack_dude/Downloads/mini-amazon/include -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/MiniAmazon.dir/src/RecommendationEngine.cpp.o -c /home/hack_dude/Downloads/mini-amazon/src/RecommendationEngine.cpp",
+  "file": "/home/hack_dude/Downloads/mini-amazon/src/RecommendationEngine.cpp",
+  "output": "CMakeFiles/MiniAmazon.dir/src/RecommendationEngine.cpp.o"
+},
+{
+  "directory": "/home/hack_dude/Downloads/mini-amazon/build",
+  "command": "/usr/bin/c++  -I/home/hack_dude/Downloads/mini-amazon/include -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/MiniAmazon.dir/src/StockManager.cpp.o -c /home/hack_dude/Downloads/mini-amazon/src/StockManager.cpp",
+  "file": "/home/hack_dude/Downloads/mini-amazon/src/StockManager.cpp",
+  "output": "CMakeFiles/MiniAmazon.dir/src/StockManager.cpp.o"
+},
+{
+  "directory": "/home/hack_dude/Downloads/mini-amazon/build",
+  "command": "/usr/bin/c++  -I/home/hack_dude/Downloads/mini-amazon/include -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/MiniAmazon.dir/src/Utils.cpp.o -c /home/hack_dude/Downloads/mini-amazon/src/Utils.cpp",
+  "file": "/home/hack_dude/Downloads/mini-amazon/src/Utils.cpp",
+  "output": "CMakeFiles/MiniAmazon.dir/src/Utils.cpp.o"
+},
+{
+  "directory": "/home/hack_dude/Downloads/mini-amazon/build",
+  "command": "/usr/bin/c++  -I/home/hack_dude/Downloads/mini-amazon/include -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/MiniAmazon.dir/src/main.cpp.o -c /home/hack_dude/Downloads/mini-amazon/src/main.cpp",
+  "file": "/home/hack_dude/Downloads/mini-amazon/src/main.cpp",
+  "output": "CMakeFiles/MiniAmazon.dir/src/main.cpp.o"
+}
+]
